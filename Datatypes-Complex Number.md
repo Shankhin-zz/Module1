@@ -28,3 +28,4 @@ print(x.imag)
 
 
 ## Result
+The above program is executed and verified through terminal 
