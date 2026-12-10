@@ -20,3 +20,4 @@ print(ch2)
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4089bb61-44d8-48ad-801c-09b39ebf4a3a" />
 
 ## Result
+The above program is executed and verified through terminal 
